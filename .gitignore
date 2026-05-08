@@ -1,0 +1,5 @@
+# .gitignore
+*.wav
+*.mp3
+env/
+__pycache__/

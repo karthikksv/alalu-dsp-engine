@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+librosa
+pyrubberband
+pydub
+numpy
+soundfile
+scipy

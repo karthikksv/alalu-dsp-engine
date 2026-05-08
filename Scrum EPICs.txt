@@ -1,0 +1,33 @@
+Epic 1: The Technical Spike (Immediate Priority)
+[ ] Block the Time: Guard the 4-hour window for the librosa + pyrubberband test.
+
+[ ] Prep the Data: Isolate two high-quality melodic house tracks from the Underground Radar playlist that you know mix well manually.
+
+[ ] The Oracle Dev Test: Hand the tracks to your friend. Give him the strict constraint: No dodiku/MixingBear. Build a clean script to detect the downbeat and time-stretch Track B.
+
+[ ] The Decision Gate: Evaluate the audio output.
+
+If clean: Draft the ₹2L + Equity milestone contract for him.
+
+If muddy/failed: Lock in the decision to use Toptal for Milestone 1.
+
+Epic 2: The Soft-Commit Syndicate (Funding)
+[ ] Update Slide 10: Change the pitch deck's "Ask" slide to target ₹15 Lakhs – ₹20 Lakhs specifically for a 3-to-4-week elite DSP sprint.
+
+[ ] Send the Feelers: Blast the pre-drafted WhatsApp/LinkedIn message to your network (specifically targeting your IIT/IIIT tech contacts).
+
+[ ] Log the Commits: Create a simple spreadsheet. Track who committed, the amount, and the date.
+
+[ ] Hold the Line: Do not collect a single rupee until you hit the ₹15L minimum threshold.
+
+Epic 3: Legal & Incorporation (The Umbrella)
+[ ] Finalize the Umbrella Name: Decide between Aetheria Innovations Pvt Ltd, NexusForge, or your preferred variation.
+
+[ ] Trigger the CS: Message your Company Secretary with the top 3 name choices to submit to the MCA's RUN portal.
+
+[ ] Wait: Put legal out of your mind until the MCA approves the name and the CS asks for your digital signatures.
+
+Epic 4: Branding & Product Identity
+[ ] Domain Check: Go to Namecheap or Google Domains and check availability for alalu.fm, alalu.io, laya.fm, laya.io, etc.
+
+[ ] The Designer Brief: Message your friend who offered branding help. Ask for 2 or 3 rapid, minimalist typographic mockups for "Alalu" and "Laya" to see how they look on a dark background.
